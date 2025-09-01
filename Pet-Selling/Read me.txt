@@ -1,0 +1,9 @@
+Needed Tools 
+
+INSTALL XAMPP SERVER
+https://webwerks.dl.sourceforge.net/project/xampp/XAMPP%20Windows/8.2.12/xampp-windows-x64-8.2.12-0-VS16-installer.exe?viasf=1
+
+
+Install Visual Studio Codes
+https://vscode.download.prss.microsoft.com/dbazure/download/stable/360a4e4fd251bfce169a4ddf857c7d25d1ad40da/VSCodeUserSetup-x64-1.103.1.exe
+

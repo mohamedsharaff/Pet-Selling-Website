@@ -1,0 +1,32 @@
+*{
+}
+
+body{
+
+    background: url("../../images/1755099303cat\ \(3\).jpg");
+    background-size:cover;
+
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+    overflow: hidden;
+}
+
+.login-container{
+
+    font-family:Arial, Helvetica, sans-serif;
+    background-color: rgba(41, 41, 41, 0.424);
+    color: white;
+    width: 350px;
+    padding: 20px;
+    border-radius: 20px;
+
+
+}
+
+.login-container input, .login-container button {
+
+    margin-top: 10px;
+
+}
